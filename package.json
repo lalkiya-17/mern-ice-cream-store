@@ -1,0 +1,1 @@
+{"name": "mern-ice-cream-store","version": "1.0.0","private": true,"scripts": {"dev": "concurrently --kill-others-on-fail \"nodemon server/server.js\" \"npm start --prefix client\""},"dependencies": {}}
